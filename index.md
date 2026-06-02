@@ -10,8 +10,8 @@ permalink: /
   <div style="flex: 0 0 230px; text-align: center;">
     <img src="/assets/images/bio-photo.jpg" style="width: 100%; max-width: 230px; border-radius: 8px; margin-bottom: 12px;">
     <p style="margin: 0; font-size: 0.95em; line-height: 1.6;">
-  <a href="mailto:yuanhao.liang@hertford.ox.ac.uk">Email</a><br>
   <a href="https://scholar.google.com/citations?user=ndl6F30AAAAJ">Google Scholar</a> &nbsp;|&nbsp;
+  <a href="mailto:yuanhao.liang@hertford.ox.ac.uk">Email</a><br>
   <a href="https://www.linkedin.com/in/yuanhao-liang-81976981/">LinkedIn</a> &nbsp;|&nbsp;
   <a href="{{ '/assets/file/CV_Yuanhao.pdf' | relative_url }}">CV</a>
 </p>
