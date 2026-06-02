@@ -13,8 +13,7 @@ permalink: /
   <a href="mailto:yuanhao.liang@hertford.ox.ac.uk">Email</a><br>
   <a href="https://scholar.google.com/citations?user=ndl6F30AAAAJ">Google Scholar</a> &nbsp;|&nbsp;
   <a href="https://www.linkedin.com/in/yuanhao-liang-81976981/">LinkedIn</a> &nbsp;|&nbsp;
-  <a href="https://github.com/OswinLeung">GitHub</a> &nbsp;|&nbsp;
-  <a href="/assets/files/CV_Yuanhao.pdf">CV</a>
+  <a href="{{ '/assets/file/CV_Yuanhao.pdf' | relative_url }}">CV</a>
 </p>
   </div>
 
@@ -55,8 +54,8 @@ Feel free to reach out for collaboration.
           <strong>Yuanhao Liang</strong>, James Wang, Kaiwen Xue, ... , Zaijun Chen
           <br>
           <em>Light: Science & Applications, 2026</em>
-          <br>
-          <a href="https://www.nature.com/articles/s41377-026-02206-8" target="_blank">Paper</a>
+          &nbsp;&nbsp;
+          <a href="https://www.nature.com/articles/s41377-026-02206-8" target="_blank">[Paper]</a>
       
           <p style="margin-top:8px;font-size:0.95em;">
             We developed FAST-ONN, a free-space optical neural network architecture that combines VCSEL arrays and spatial light modulators for ultrafast AI computing. The system enables high-speed convolution and in-memory processing with low latency and energy consumption. We demonstrate optical inference at 100 million frames per second and scalable photonic training for next-generation AI hardware.
