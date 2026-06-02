@@ -10,12 +10,12 @@ permalink: /
   <div style="flex: 0 0 230px; text-align: center;">
     <img src="/assets/images/bio-photo.jpg" style="width: 100%; max-width: 230px; border-radius: 8px; margin-bottom: 12px;">
     <p style="margin: 0; font-size: 0.95em; line-height: 1.6;">
-        <a href="mailto:yuanhao.liang@hertford.ox.ac.uk">Email</a><br>
-        <a href="https://scholar.google.com/citations?user=ndl6F30AAAAJ">Google Scholar</a> &nbsp;|&nbsp;
-        <a href="https://www.linkedin.com/in/yuanhao-liang-81976981/">LinkedIn</a> &nbsp;|&nbsp;
-        <a href="https://github.com/OswinLeung">GitHub</a> &nbsp;|&nbsp;
-        <a href="/assets/files/CV_Yuanhao.pdf">CV</a>
-      </p>
+  <a href="mailto:yuanhao.liang@hertford.ox.ac.uk">Email</a><br>
+  <a href="https://scholar.google.com/citations?user=ndl6F30AAAAJ">Google Scholar</a> &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/yuanhao-liang-81976981/">LinkedIn</a> &nbsp;|&nbsp;
+  <a href="https://github.com/OswinLeung">GitHub</a> &nbsp;|&nbsp;
+  <a href="/assets/files/CV_Yuanhao.pdf">CV</a>
+</p>
   </div>
 
   <div style="flex: 1 1 400px;" markdown="1">
@@ -44,21 +44,25 @@ Feel free to reach out for collaboration.
 
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
 
-  <tr>
-    <td style="padding:20px;width:35%;vertical-align:middle; text-align: center;">
-      <img src="/assets/images/41377_2026_2206_Fig2.jpg" style="width:100%; max-width: 240px; border-radius: 8px;">
-    </td>
-    <td style="padding:20px;width:65%;vertical-align:middle">
-      <span style="font-weight: bold; font-size: 1.1em;">Free-space optical in-memory computing</span>
-      <br>
-      <strong>Yuanhao Liang</strong>, James Wang, Kaiwen Xue, ... , Zaijun Chen
-      <br>
-      <em>Light: Science & Applications, 2026</em>
-      <p style="margin-top: 8px; font-size: 0.95em;">
-        We developed FAST-ONN, a free-space optical neural network that combines VCSEL arrays and spatial light modulators for ultrafast AI computing. The system enables high-speed convolution and in-memory processing with low latency and energy consumption. We demonstrated YOLO feature extraction at 100 million frames per second and in-system photonic training, providing a scalable platform for next-generation optical AI hardware.
-      </p>
-    </td>
-  </tr>
+    <tr>
+        <td style="padding:20px;width:35%;vertical-align:middle;text-align:center;">
+          <img src="/assets/images/41377_2026_2206_Fig2.jpg" style="width:100%;max-width:240px;border-radius:8px;">
+        </td>
+      
+        <td style="padding:20px;width:65%;vertical-align:middle">
+          <span style="font-weight:bold;font-size:1.1em;">High-clockrate Free-space Optical In-memory Computing</span>
+          <br>
+          <strong>Yuanhao Liang</strong>, James Wang, Kaiwen Xue, ... , Zaijun Chen
+          <br>
+          <em>Light: Science & Applications, 2026</em>
+          <br>
+          <a href="https://www.nature.com/articles/s41377-026-02206-8" target="_blank">Paper</a>
+      
+          <p style="margin-top:8px;font-size:0.95em;">
+            We developed FAST-ONN, a free-space optical neural network architecture that combines VCSEL arrays and spatial light modulators for ultrafast AI computing. The system enables high-speed convolution and in-memory processing with low latency and energy consumption. We demonstrate optical inference at 100 million frames per second and scalable photonic training for next-generation AI hardware.
+          </p>
+        </td>
+      </tr>
 
 </table>
 
