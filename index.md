@@ -73,7 +73,7 @@ Feel free to reach out for collaboration.
 
 ### Conference Papers
 
-1. **Yuanhao Liang**, James Wang, Xinyi Ren, ... , and Zaijun Chen. “VCSEL Optical Neural Networks for High-throughput AI Training.” *Conference on Lasers and Electro-Optics (CLEO)*, 2025.
+1. **Yuanhao Liang**, James Wang, Xinyi Ren, ... , and Zaijun Chen. “VCSEL Optical Neural Networks for High-throughput AI Training.” *CCLEO*, 2025.
 2. Kaiwen Xue, Lian Zhou, ... , **Yuanhao Liang**, ... , and Zaijun Chen. “Scalable, Low-energy Homodyne Computing Crossbar based on TFLN and SiN/Si Photonics.” *CLEO*, 2025.
 3. Yuan Li, Lian Zhou, ... , **Yuanhao Liang**, ... , and Zaijun Chen. “Single-shot In-sensor Optical Spectral AI Processing.” *CLEO*, 2025.
 4. Ran Yin, Yue Yu, ... , **Yuanhao Liang**, ... , and Mengjie Yu. “Intrinsic Frequency Noise of Thin-film Lithium Niobate Platforms.” *CLEO*, 2025.
